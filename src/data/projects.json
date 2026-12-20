@@ -1,0 +1,151 @@
+{
+  "fetchedAt": "2026-12-20T21:41:09.239Z",
+  "source": "manual",
+  "items": [
+    {
+      "name": "CiniPhille",
+      "owner": "Shaha01",
+      "description": "A Vue 3 + Pinia movie catalog on live TMDB data: films and series, search, trailers, cast, upcoming releases and favourites. RU/EN.",
+      "url": "https://github.com/Shaha01/CiniPhille",
+      "homepage": "https://shaha01.github.io/CiniPhille",
+      "stars": 1,
+      "forks": 0,
+      "pushedAt": "2026-12-06T18:22:16Z",
+      "createdAt": "2026-12-06T18:22:16Z",
+      "topics": [],
+      "languages": [
+        {
+          "name": "Vue",
+          "color": null,
+          "pct": 62
+        },
+        {
+          "name": "JavaScript",
+          "color": null,
+          "pct": 24
+        },
+        {
+          "name": "CSS",
+          "color": null,
+          "pct": 12
+        }
+      ]
+    },
+    {
+      "name": "Cyberpunk2077-VUE",
+      "owner": "Shaha01",
+      "description": "A Cyberpunk 2077 fan landing in Vue: neural-link boot screen, lore, Night City districts, characters, timeline and Phantom Liberty. RU/EN/UZ.",
+      "url": "https://github.com/Shaha01/Cyberpunk2077-VUE",
+      "homepage": "https://shaha01.github.io/Cyberpunk2077-VUE/",
+      "stars": 1,
+      "forks": 0,
+      "pushedAt": "2026-11-13T21:40:08Z",
+      "createdAt": "2026-11-13T21:40:08Z",
+      "topics": [],
+      "languages": [
+        {
+          "name": "Vue",
+          "color": null,
+          "pct": 45
+        },
+        {
+          "name": "SCSS",
+          "color": null,
+          "pct": 35
+        },
+        {
+          "name": "JavaScript",
+          "color": null,
+          "pct": 18
+        }
+      ]
+    },
+    {
+      "name": "PingPong",
+      "owner": "Shaha01",
+      "description": "F1-styled ping pong on Canvas: lights-out start, play vs the computer, two players on one keyboard or online via PeerJS. First to 15.",
+      "url": "https://github.com/Shaha01/PingPong",
+      "homepage": "https://shaha01.github.io/PingPong",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-11-13T21:29:51Z",
+      "createdAt": "2026-11-13T21:29:51Z",
+      "topics": [],
+      "languages": [
+        {
+          "name": "JavaScript",
+          "color": null,
+          "pct": 70
+        },
+        {
+          "name": "CSS",
+          "color": null,
+          "pct": 18
+        },
+        {
+          "name": "HTML",
+          "color": null,
+          "pct": 12
+        }
+      ]
+    },
+    {
+      "name": "Weather-VUE",
+      "owner": "Shaha01",
+      "description": "Real-time weather on Vue and OpenWeather: geolocation and city search, local time, hourly and 8-day forecast, live rain, snow and storm effects. °C/°F, RU/EN.",
+      "url": "https://github.com/Shaha01/Weather-VUE",
+      "homepage": "https://shaha01.github.io/Weather-VUE/",
+      "stars": 1,
+      "forks": 0,
+      "pushedAt": "2026-11-14T09:50:39Z",
+      "createdAt": "2026-11-14T09:50:39Z",
+      "topics": [],
+      "languages": [
+        {
+          "name": "Vue",
+          "color": null,
+          "pct": 50
+        },
+        {
+          "name": "JavaScript",
+          "color": null,
+          "pct": 30
+        },
+        {
+          "name": "CSS",
+          "color": null,
+          "pct": 18
+        }
+      ]
+    },
+    {
+      "name": "F1-Maps",
+      "owner": "Shaha01",
+      "description": "Formula 1 circuits in 3D on Three.js: every 2026 track with real elevation, a simulated lap with telemetry, orbit/chase/onboard cameras and an elevation profile. RU/EN/UZ.",
+      "url": "https://github.com/Shaha01/F1-Maps",
+      "homepage": "https://shaha01.github.io/F1-Maps/",
+      "stars": 1,
+      "forks": 0,
+      "pushedAt": "2026-11-14T15:24:43Z",
+      "createdAt": "2026-11-14T15:24:43Z",
+      "topics": [],
+      "languages": [
+        {
+          "name": "JavaScript",
+          "color": null,
+          "pct": 75
+        },
+        {
+          "name": "HTML",
+          "color": null,
+          "pct": 15
+        },
+        {
+          "name": "CSS",
+          "color": null,
+          "pct": 10
+        }
+      ]
+    }
+  ]
+}
